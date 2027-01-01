@@ -1,0 +1,19 @@
+import axios from 'axios';
+
+const API_BASE_URL = 'http://localhost:8080/api/employees';
+
+export const getAllEmployees = () => axios.get(API_BASE_URL);
+
+export const getEmployeeById = (id) => axios.get(`${API_BASE_URL}/${id}`);
+
+export const createEmployee = (employee) => axios.post(API_BASE_URL, employee);
+
+export const updateEmployee = (id, employee) => axios.put(`${API_BASE_URL}/${id}`, employee);
+
+export const deleteEmployee = (id) => axios.delete(`${API_BASE_URL}/${id}`);
+
+export const searchEmployees = (keyword) =>
+  axios.get(`${API_BASE_URL}/search`, { params: { keyword } });
+
+export const toggleEmployeeStatus = (id) =>
+  axios.patch(`${API_BASE_URL}/${id}/status`);

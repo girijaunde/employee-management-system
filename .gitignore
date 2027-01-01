@@ -1,0 +1,26 @@
+# IDE & Tooling
+.vscode/
+.idea/
+.github/modernize/
+*.iml
+*.iws
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & env
+*.log
+.env
+.env.local
+application-local.properties
+
+# Backend build outputs (also ignored in Backend/.gitignore)
+Backend/target/
+
+# Frontend build outputs (also ignored in Frontend/.gitignore)
+Frontend/node_modules/
+Frontend/dist/
+Frontend/dist-ssr/
